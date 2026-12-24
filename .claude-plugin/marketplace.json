@@ -1,0 +1,12 @@
+{
+  "name": "donner-pass-driving",
+  "owner": { "name": "Tobi Knaup" },
+  "description": "Donner Pass driving recommendations",
+  "plugins": [
+    {
+      "name": "donner-pass",
+      "source": "./",
+      "description": "Driving recommendation for Donner Pass (I-80, Auburn to Truckee) from live NWS and Caltrans data"
+    }
+  ]
+}

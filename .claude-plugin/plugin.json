@@ -1,0 +1,9 @@
+{
+  "name": "donner-pass",
+  "version": "1.0.0",
+  "description": "Driving recommendation for Donner Pass (I-80, Auburn to Truckee) from live NWS and Caltrans data",
+  "author": { "name": "Tobi Knaup" },
+  "repository": "https://github.com/guenter/donner-pass-driving",
+  "license": "MIT",
+  "keywords": ["donner-pass", "i-80", "tahoe", "caltrans", "weather", "chain-control"]
+}
